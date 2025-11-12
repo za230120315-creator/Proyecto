@@ -34,7 +34,7 @@ $result = mysqli_query($conn, "SELECT * FROM notificaciones");
 <h2>Notificaciones</h2>
 
 <form method="POST">
-    Para (correo): <input type="email" name="para" required><br>
+    Para (usuario): <input type="text" name="para" required><br>
     Asunto: <input type="text" name="asunto" required><br>
     Mensaje: <textarea name="mensaje" required></textarea><br>
     <button type="submit" name="guardar">Enviar Notificación</button>

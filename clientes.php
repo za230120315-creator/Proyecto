@@ -6,17 +6,17 @@ if ($_SESSION['rol'] != 'Director') {
     exit();
 }
 
-// === AGREGAR CLIENTE ===
+// === AGREGAR CLIENTE === hola chavos
 if (isset($_POST['agregar'])) {
     $nombre = $_POST['nombre'];
     $correo = $_POST['correo'];
     $telefono = $_POST['telefono'];
-
+:
     $conn->query("INSERT INTO clientes (nombre, correo, telefono) 
                       VALUES ('$nombre', '$correo', '$telefono')");
 }
 
-// === EDITAR CLIENTE ===
+// === EDITAR CLIENTE === cskd
 if (isset($_POST['editar'])) {
     $id = $_POST['id'];
     $nombre = $_POST['nombre'];
